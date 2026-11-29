@@ -28,3 +28,10 @@
 - [guanacaste](https://www.cleanlivecostarica.com/zonas/guanacaste/)
 - [puntarenas](https://www.cleanlivecostarica.com/zonas/puntarenas/)
 - [limon](https://www.cleanlivecostarica.com/zonas/limon/)
+
+## Guías y cobertura local
+- [Cómo detectar una fuga oculta](https://www.cleanlivecostarica.com/guias/fugas-de-agua/)
+- [Qué hacer ante una tubería obstruida](https://www.cleanlivecostarica.com/guias/tuberias-obstruidas/)
+- [Causas de baja presión](https://www.cleanlivecostarica.com/guias/baja-presion/)
+- [Fontanero en Escazú](https://www.cleanlivecostarica.com/zonas/san-jose/escazu/)
+- [Fontanero en Santa Ana](https://www.cleanlivecostarica.com/zonas/san-jose/santa-ana/)
