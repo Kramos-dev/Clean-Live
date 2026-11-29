@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,14 +15,14 @@
 <meta name="keywords" content="fontanero 24 horas, fontanero 24/7, plomero 24 horas, plomero 24/7, fontanero de emergencia, plomero de emergencia, fontanería de emergencia, plomería de emergencia, fontanero urgente, plomero urgente, fontanero nocturno, fontanero domingo, fontanero fines de semana, fontanero feriados, fontanero San José 24/7, plomero San José 24/7">
 <title>Fontanero 24/7 en Costa Rica | Emergencias de Plomería Urgentes</title>
 <link rel="canonical" href="https://www.cleanlivecostarica.com/servicios/fontanero-24-7/">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="geo.region" content="CR">
 <meta name="geo.placename" content="San José, Costa Rica">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CR">
-<meta property="og:site_name" content="Fontaneros Costa Rica">
+<meta property="og:site_name" content="Clean Live Costa Rica">
 <meta property="og:title" content="Fontanero de Emergencia 24/7 en Costa Rica | Fontaneros Costa Rica">
 <meta property="og:description" content="Respuesta inmediata a cualquier emergencia de plomería, de día, de noche, domingos y feriados, en toda la GAM. Llama +506 6302-6080">
 <meta property="og:url" content="https://www.cleanlivecostarica.com/servicios/fontanero-24-7/">
@@ -38,78 +38,141 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "serviceType": "Fontanero de emergencia 24/7",
-  "name": "Fontanero de Emergencia 24/7",
-  "provider": {
-    "@type": "HomeAndConstructionBusiness",
-    "name": "Fontaneros Costa Rica",
-    "alternateName": "Clean Live Costa Rica",
-    "telephone": "+506-6302-6080",
-    "url": "https://www.cleanlivecostarica.com/"
-  },
-  "areaServed": [
-    {"@type": "City", "name": "San José"},
-    {"@type": "City", "name": "Heredia"},
-    {"@type": "City", "name": "Alajuela"},
-    {"@type": "City", "name": "Cartago"}
-  ],
-  "description": "Servicio de fontanería y plomería de emergencia disponible 24 horas al día, los 7 días de la semana, incluyendo noches, domingos y feriados, en toda la Gran Área Metropolitana de Costa Rica.",
-  "offers": {
-    "@type": "Offer",
-    "priceRange": "₡₡",
-    "availability": "https://schema.org/InStock"
-  }
-}
-</script>
-
-<!-- Schema.org: FAQPage -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "¿Realmente atienden fontanería las 24 horas, los 7 días?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Sí. Nuestro servicio de emergencia está disponible de día, de noche, fines de semana y feriados en toda la Gran Área Metropolitana."}
+      "@type": "Service",
+      "serviceType": "Fontanero de emergencia 24/7",
+      "name": "Fontanero de Emergencia 24/7",
+      "provider": {
+        "@id": "https://www.cleanlivecostarica.com/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "San José"
+        },
+        {
+          "@type": "City",
+          "name": "Heredia"
+        },
+        {
+          "@type": "City",
+          "name": "Alajuela"
+        },
+        {
+          "@type": "City",
+          "name": "Cartago"
+        }
+      ],
+      "description": "Servicio de fontanería y plomería de emergencia disponible 24 horas al día, los 7 días de la semana, incluyendo noches, domingos y feriados, en toda la Gran Área Metropolitana de Costa Rica.",
+      "@id": "https://www.cleanlivecostarica.com/servicios/fontanero-24-7/#service",
+      "url": "https://www.cleanlivecostarica.com/servicios/fontanero-24-7/"
     },
     {
-      "@type": "Question",
-      "name": "¿Cuánto tarda en llegar un fontanero de emergencia?",
-      "acceptedAnswer": {"@type": "Answer", "text": "En la mayoría de los casos respondemos en minutos y llegamos el mismo día, priorizando las emergencias activas como fugas o tuberías rotas."}
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Realmente atienden fontanería las 24 horas, los 7 días?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Nuestro servicio de emergencia está disponible de día, de noche, fines de semana y feriados en toda la Gran Área Metropolitana."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto tarda en llegar un fontanero de emergencia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En la mayoría de los casos respondemos en minutos y llegamos el mismo día, priorizando las emergencias activas como fugas o tuberías rotas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El servicio nocturno o de fin de semana tiene un costo adicional?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El costo depende del tipo de emergencia y el horario. Siempre confirmamos el presupuesto antes de iniciar cualquier trabajo, sin sorpresas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué tipo de emergencias de plomería atienden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fugas de agua, tuberías rotas, baños taqueados, calentadores que fallan, baja presión repentina y cualquier situación que no pueda esperar hasta el día siguiente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cubren toda Costa Rica o solo San José?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cubrimos toda la Gran Área Metropolitana: San José, Heredia, Alajuela y Cartago."
+          }
+        }
+      ],
+      "@id": "https://www.cleanlivecostarica.com/servicios/fontanero-24-7/#webpage",
+      "url": "https://www.cleanlivecostarica.com/servicios/fontanero-24-7/",
+      "inLanguage": "es-CR",
+      "isPartOf": {
+        "@id": "https://www.cleanlivecostarica.com/#website"
+      },
+      "about": {
+        "@id": "https://www.cleanlivecostarica.com/servicios/fontanero-24-7/#service"
+      }
     },
     {
-      "@type": "Question",
-      "name": "¿El servicio nocturno o de fin de semana tiene un costo adicional?",
-      "acceptedAnswer": {"@type": "Answer", "text": "El costo depende del tipo de emergencia y el horario. Siempre confirmamos el presupuesto antes de iniciar cualquier trabajo, sin sorpresas."}
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.cleanlivecostarica.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Servicios",
+          "item": "https://www.cleanlivecostarica.com/#servicios"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Fontanero 24/7",
+          "item": "https://www.cleanlivecostarica.com/servicios/fontanero-24-7/"
+        }
+      ],
+      "@id": "https://www.cleanlivecostarica.com/servicios/fontanero-24-7/#breadcrumb"
     },
     {
-      "@type": "Question",
-      "name": "¿Qué tipo de emergencias de plomería atienden?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Fugas de agua, tuberías rotas, baños taqueados, calentadores que fallan, baja presión repentina y cualquier situación que no pueda esperar hasta el día siguiente."}
+      "@type": "Plumber",
+      "@id": "https://www.cleanlivecostarica.com/#business",
+      "name": "Clean Live Costa Rica",
+      "alternateName": "Fontaneros Costa Rica",
+      "url": "https://www.cleanlivecostarica.com/",
+      "telephone": "+50663026080"
     },
     {
-      "@type": "Question",
-      "name": "¿Cubren toda Costa Rica o solo San José?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Cubrimos toda la Gran Área Metropolitana: San José, Heredia, Alajuela y Cartago."}
+      "@type": "WebSite",
+      "@id": "https://www.cleanlivecostarica.com/#website",
+      "url": "https://www.cleanlivecostarica.com/",
+      "name": "Clean Live Costa Rica",
+      "publisher": {
+        "@id": "https://www.cleanlivecostarica.com/#business"
+      },
+      "inLanguage": "es-CR"
     }
   ]
 }
 </script>
 
+<!-- Schema.org: FAQPage -->
+
+
 <!-- Schema.org: BreadcrumbList -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.cleanlivecostarica.com/"},
-    {"@type": "ListItem", "position": 2, "name": "Servicios", "item": "https://www.cleanlivecostarica.com/#servicios"},
-    {"@type": "ListItem", "position": 3, "name": "Fontanero 24/7", "item": "https://www.cleanlivecostarica.com/servicios/fontanero-24-7/"}
-  ]
-}
-</script>
+
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
